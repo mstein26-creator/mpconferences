@@ -24,8 +24,23 @@ Open the HTML files in any editor. There is no config file and nothing to compil
 | Room names, prices, descriptions | `index.html`, the Spaces section |
 | Photographs | `images/`. Keep the filenames, or change the `src` in the HTML to match a new file. |
 | Booking form rooms | `book.html`, the Room `<select>`. Only The Suite and The Conference Room belong there. |
-| Hours | Monday through Friday, 8:00 AM to 5:00 PM. Extended hours and weekend options are available at an additional cost. Written in `index.html` (location, FAQ, footer, and the LocalBusiness structured data) and in `book.html` (the form, the aside, and the footer). |
-| House rules | `index.html`, the FAQ. The wording is plain on purpose. Replace a paragraph when a written policy exists. HTML comments in that file mark the spots. |
+| Hours | Monday through Friday, 8:00 AM to 5:00 PM. Extended hours and weekend options are available at an additional cost. Overtime is $150 an hour for The Conference Room and $250 an hour for The Suite, with approval from the on-site manager. Written in `index.html` (location, policies, FAQ, footer, and the LocalBusiness structured data) and in `book.html`. |
+| Rental policies | `index.html`, the Rental Policies section (`#policies`), also linked from the nav and footer. `book.html` has a short summary and a link beside the form. The FAQ matches these rules. |
+
+Rental policies, in plain language:
+
+- Confirmation: a request is not a booking. The date is reserved only after email or phone confirmation.
+- Payment: payment in full is due when the booking is confirmed. Weekly rentals are paid in full before the first day. The site does not take payment.
+- Deposit: a $200 refundable deposit is required for every booking and is returned after the space is inspected.
+- Cancellation: cancel 7 or more days before the start date for a full refund. Cancellations under 7 days, and no-shows, are charged in full. If Micropieces has to cancel, the renter gets a full refund or a new date.
+- Hours and overtime: Monday through Friday, 8:00 AM to 5:00 PM. Extended hours and weekends cost extra. Reserved time includes setup and time to pick up after the group. Overtime must be approved by the on-site manager: $150 an hour for The Conference Room, $250 an hour for The Suite.
+- Capacity: The Conference Room seats 16–20. The Suite holds up to 50. These are firm safety limits.
+- Cleanup: please pick up after the group before leaving and put all trash in the trash cans provided. Micropieces handles the cleaning. The renter is responsible for damage beyond normal wear, which may be deducted from the $200 deposit.
+- Food and drink: light refreshments and catered meals are welcome. The renter or caterer removes all food, supplies, and trash before leaving. No cooking appliances.
+- Alcohol: not permitted.
+- Wi-Fi and AV: included. Do not leave equipment overnight. Micropieces is not responsible for items left behind.
+- Parking and conduct: park only in designated spaces and keep noise at a professional level.
+- Liability: renters are responsible for any damage or injury caused by their group.
 | Phone, email, address | Header, contact section, footer, and the form’s aside. |
 
 Current rates, also written in `index.html`:

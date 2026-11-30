@@ -183,7 +183,7 @@ p {
 
 .nav-desktop {
   display: none;
-  gap: 1.4rem;
+  gap: 1rem;
   align-items: center;
 }
 
@@ -402,6 +402,11 @@ p {
   margin-top: 0.9rem;
   color: var(--muted);
   font-size: 1.08rem;
+}
+
+.intro a {
+  color: var(--copper);
+  font-weight: 700;
 }
 
 .room {
@@ -676,6 +681,53 @@ address {
   margin: 0 0 1rem;
 }
 
+#policies {
+  scroll-margin-top: 5.5rem;
+}
+
+.policies {
+  display: grid;
+  gap: 0.8rem;
+  margin: 1.6rem 0 0;
+  padding: 0;
+}
+
+.policies > div {
+  background: var(--card);
+  border-radius: 0.8rem;
+  outline: 1px solid rgba(14, 28, 47, 0.08);
+  padding: 1rem 1.05rem 1.1rem;
+}
+
+.policies dt {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 1.28rem;
+  font-weight: 560;
+  letter-spacing: -0.02em;
+  color: var(--navy);
+}
+
+.policies dd {
+  margin: 0.4rem 0 0;
+  color: var(--muted);
+}
+
+.policy-callout {
+  margin-top: 1.2rem;
+}
+
+.policy-callout a {
+  color: var(--copper);
+  font-weight: 700;
+  text-underline-offset: 0.18em;
+}
+
+.policy-callout a:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
 .contact-grid {
   margin-top: 1.4rem;
 }
@@ -946,6 +998,13 @@ textarea:focus-visible,
   text-decoration: underline;
 }
 
+.aside a.more {
+  display: inline-block;
+  margin-top: 0.45rem;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
 .aside dl {
   margin: 1rem 0 0;
 }
@@ -1063,6 +1122,7 @@ textarea:focus-visible,
   .cards,
   .usecases ul,
   .steps,
+  .policies,
   .footer-grid {
     grid-template-columns: 1fr 1fr;
   }
