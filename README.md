@@ -2,7 +2,7 @@
 
 Static site for Micropieces Conference Rooms, the meeting-space extension of Micropieces, LLC. It is plain HTML, CSS, JavaScript, and photographs. GitHub Pages serves the files from the root of `main`. There is no build step and no GitHub Action.
 
-The only rental location is the Stafford office, 3619 Richmond Hwy #127, Stafford, VA 22554.
+The only rental location is the Stafford office, 3619 Richmond Hwy #127, Stafford, VA 22554. Hours are Monday through Friday, 8:00 AM to 5:00 PM. Extended hours and weekend options are available at an additional cost.
 
 ## Deploy
 
@@ -24,7 +24,8 @@ Open the HTML files in any editor. There is no config file and nothing to compil
 | Room names, prices, descriptions | `index.html`, the Spaces section |
 | Photographs | `images/`. Keep the filenames, or change the `src` in the HTML to match a new file. |
 | Booking form rooms | `book.html`, the Room `<select>`. Only The Suite and The Conference Room belong there. |
-| Hours and house rules | `index.html`, the Location note and the FAQ. The wording is plain on purpose. Replace a paragraph when a written policy exists. HTML comments in that file mark the spots. |
+| Hours | Monday through Friday, 8:00 AM to 5:00 PM. Extended hours and weekend options are available at an additional cost. Written in `index.html` (location, FAQ, footer, and the LocalBusiness structured data) and in `book.html` (the form, the aside, and the footer). |
+| House rules | `index.html`, the FAQ. The wording is plain on purpose. Replace a paragraph when a written policy exists. HTML comments in that file mark the spots. |
 | Phone, email, address | Header, contact section, footer, and the form’s aside. |
 
 Current rates, also written in `index.html`:

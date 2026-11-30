@@ -46,7 +46,13 @@
           "postalCode": "22554",
           "addressCountry": "US"
         },
-        "areaServed": "Northern Virginia"
+        "areaServed": "Northern Virginia",
+        "openingHoursSpecification": {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "08:00",
+          "closes": "17:00"
+        }
       }
     </script>
   </head>
@@ -379,13 +385,10 @@
             <p style="margin-top: 0.8rem">
               <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=3619%20Richmond%20Hwy%20%23127%2C%20Stafford%2C%20VA%2022554">Open the address in Google Maps</a>
             </p>
-            <!-- EDIT: replace this hours note when a standing schedule is ready. -->
             <div class="note">
               <h3>Hours</h3>
-              <p>
-                Hours are set with each booking. Tell us when you need the room opened and closed, and we will confirm
-                that schedule by email or phone. A standing calendar is not posted yet.
-              </p>
+              <p>Monday through Friday, 8:00 AM to 5:00 PM.</p>
+              <p>Extended hours and weekend options are available at an additional cost.</p>
             </div>
           </div>
           <iframe
@@ -419,8 +422,8 @@
             <details>
               <summary>What are the hours?</summary>
               <p>
-                Tell us the arrival and departure times you need in the request. We confirm those hours directly. A
-                published daily schedule is not posted yet.
+                Monday through Friday, 8:00 AM to 5:00 PM. Extended hours and weekend options are available at an
+                additional cost.
               </p>
             </details>
             <details>
@@ -483,6 +486,10 @@
             3619 Richmond Hwy #127<br />
             Stafford, VA 22554
           </p>
+          <p>
+            Monday through Friday, 8:00 AM to 5:00 PM. Extended hours and weekend options are available at an
+            additional cost.
+          </p>
         </div>
         <div>
           <p class="footer-label">Contact</p>
@@ -493,8 +500,7 @@
       </div>
       <div class="wrap">
         <p class="footer-note">
-          Hours and house rules that are not written out above are confirmed with each request. This site does not take
-          payment.
+          House rules that are not written out above are confirmed with each request. This site does not take payment.
         </p>
       </div>
     </footer>
