@@ -58,7 +58,7 @@ The form posts to [FormSubmit](https://formsubmit.co) at `https://formsubmit.co/
 - Captcha: on
 - After a successful send, the guest is sent to `https://mpconferences.com/thanks.html`
 
-The first time a form is submitted, FormSubmit emails the address in the form action with an activation link. Confirm that message once. After that, requests arrive as email. Nothing is stored on this site, and the site does not take payment. Each request is confirmed after it is reviewed. The form action is not shown on the page.
+The first time a form is submitted, FormSubmit emails the address in the form action with an activation link. Confirm that message once. After that, requests arrive as email. Nothing is stored on this site, and the site does not take payment. Our Office Manager will follow up by phone or email. The form action is not shown on the page.
 
 ## Check it locally
 
