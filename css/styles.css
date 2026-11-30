@@ -681,7 +681,8 @@ address {
   margin: 0 0 1rem;
 }
 
-#policies {
+#policies,
+#payment {
   scroll-margin-top: 5.5rem;
 }
 
@@ -756,6 +757,14 @@ address {
   text-decoration: none;
 }
 
+.contact-grid a[href="https://micropieces.com"] {
+  color: var(--copper);
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
 .site-footer {
   background: var(--navy);
   color: #f4f0e8;
@@ -782,7 +791,8 @@ address {
   text-decoration: none;
 }
 
-.site-footer a:hover {
+.site-footer a:hover,
+.site-footer a[href="https://micropieces.com"] {
   text-decoration: underline;
   text-underline-offset: 0.18em;
 }
@@ -1001,6 +1011,11 @@ textarea:focus-visible,
 .aside a.more {
   display: inline-block;
   margin-top: 0.45rem;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.aside a[href="https://micropieces.com"] {
   text-decoration: underline;
   text-underline-offset: 0.18em;
 }

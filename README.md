@@ -2,7 +2,7 @@
 
 Static site for Micropieces Conference Rooms, the meeting-space extension of Micropieces, LLC. It is plain HTML, CSS, JavaScript, and photographs. GitHub Pages serves the files from the root of `main`. There is no build step and no GitHub Action.
 
-The only rental location is the Stafford office, 3619 Richmond Hwy #127, Stafford, VA 22554. Hours are Monday through Friday, 8:00 AM to 5:00 PM. Extended hours and weekend options are available at an additional cost.
+The only rental location is the Stafford office, 3619 Richmond Hwy #127, Stafford, VA 22554. Hours are Monday through Friday, 8:00 AM to 5:00 PM. Extended hours and weekend options are available at an additional cost. The footer and the location section link to [Micropieces, LLC](https://micropieces.com). The link opens in a new tab.
 
 ## Deploy
 
@@ -30,7 +30,7 @@ Open the HTML files in any editor. There is no config file and nothing to compil
 Rental policies, in plain language:
 
 - Confirmation: a request is not a booking. The date is reserved only after email or phone confirmation.
-- Payment: payment in full is due when the booking is confirmed. Weekly rentals are paid in full before the first day. The site does not take payment.
+- Payment: payment in full is due when the booking is confirmed. After confirmation, Micropieces sends an invoice and payment instructions. Weekly rentals are paid in full before the first day. The site does not take payment. Accepted payment methods: Credit cards (via Square invoice), Zelle, Venmo, and wire transfer. No pay buttons, payment links, Zelle or Venmo handles, or bank details are on the site.
 - Deposit: a $200 refundable deposit is required for every booking and is returned after the space is inspected.
 - Cancellation: cancel 7 or more days before the start date for a full refund. Cancellations under 7 days, and no-shows, are charged in full. If Micropieces has to cancel, the renter gets a full refund or a new date.
 - Hours and overtime: Monday through Friday, 8:00 AM to 5:00 PM. Extended hours and weekends cost extra. Reserved time includes setup and time to pick up after the group. Overtime must be approved by the on-site manager: $150 an hour for The Conference Room, $250 an hour for The Suite.
