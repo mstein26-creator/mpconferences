@@ -41,7 +41,8 @@ Rental policies, in plain language:
 - Wi-Fi and AV: included. Do not leave equipment overnight. Micropieces is not responsible for items left behind.
 - Parking and conduct: park only in designated spaces and keep noise at a professional level.
 - Liability: renters are responsible for any damage or injury caused by their group.
-| Phone, email, address | Header, contact section, footer, and the form’s aside. |
+
+The public pages do not show a personal name, phone number, or email address. The Stafford address stays in the location section and the footer. Questions go to the booking form.
 
 Current rates, also written in `index.html`:
 
@@ -57,7 +58,7 @@ The form posts to [FormSubmit](https://formsubmit.co) at `https://formsubmit.co/
 - Captcha: on
 - After a successful send, the guest is sent to `https://mpconferences.com/thanks.html`
 
-The first time a form is submitted, FormSubmit emails Bstein@micropieces.com with an activation link. Confirm that message once. After that, requests arrive as email. Nothing is stored on this site, and the site does not take payment. Bradley Stein confirms each request by email or phone.
+The first time a form is submitted, FormSubmit emails the address in the form action with an activation link. Confirm that message once. After that, requests arrive as email. Nothing is stored on this site, and the site does not take payment. Each request is confirmed after it is reviewed. The form action is not shown on the page.
 
 ## Check it locally
 
