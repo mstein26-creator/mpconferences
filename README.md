@@ -46,8 +46,10 @@ The public pages do not show a personal name, phone number, or email address. Th
 
 Current rates, also written in `index.html`:
 
-- The Conference Room: 16–20 people, $400 a day, $1,500 a week
-- The Suite: up to 50 people, $750 a day, $3,000 a week
+- The Conference Room: 16–20 people, $250 for a half day (up to 4 hours), $400 a day, $1,500 a week
+- The Suite: up to 50 people, $500 for a half day (up to 4 hours), $750 a day, $3,000 a week
+
+`quantico.html` is the page for visitors coming from MCB Quantico. It does not state a drive time. The public contact on that page is ExecAssist@micropieces.com. The shared kitchen is described on the home page.
 
 ## Booking email
 
