@@ -8,6 +8,7 @@
   var phoneInput = document.getElementById("phone");
   var attendeesInput = document.getElementById("attendees");
   var room = document.getElementById("room");
+  var half = document.getElementById("rental-half");
   var daily = document.getElementById("rental-daily");
   var weekly = document.getElementById("rental-weekly");
   var start = document.getElementById("start-date");
@@ -68,6 +69,10 @@
     return weekly.checked;
   }
 
+  function isHalf() {
+    return half.checked;
+  }
+
   function setError(id, message) {
     var node = document.getElementById(id + "-error");
     var input = document.getElementById(id);
@@ -86,11 +91,13 @@
 
   function syncRentalFields() {
     var weeklyRental = isWeekly();
-    endWrap.hidden = weeklyRental;
+    var halfRental = isHalf();
+    endWrap.hidden = weeklyRental || halfRental;
     weeksWrap.hidden = !weeklyRental;
-    end.required = !weeklyRental;
+    end.required = !weeklyRental && !halfRental;
     weeks.required = weeklyRental;
     weeks.disabled = !weeklyRental;
+    if (halfRental && isRealDate(start.value)) end.value = start.value;
     updateSchedule();
   }
 
@@ -98,6 +105,12 @@
     if (!isRealDate(start.value)) {
       schedule.hidden = true;
       schedule.textContent = "";
+      return;
+    }
+    if (isHalf()) {
+      end.value = start.value;
+      schedule.hidden = false;
+      schedule.textContent = "Half day on " + formatLong(start.value) + " (up to 4 hours).";
       return;
     }
     if (isWeekly()) {
@@ -156,7 +169,9 @@
       fail("start-date", "Start date cannot be in the past.");
     }
 
-    if (isWeekly()) {
+    if (isHalf()) {
+      if (isRealDate(start.value)) end.value = start.value;
+    } else if (isWeekly()) {
       var count = Number(weeks.value);
       if (!Number.isInteger(count) || count < 1 || count > 26) {
         fail("weeks", "Enter 1 to 26 weeks.");
@@ -196,6 +211,7 @@
   });
   end.addEventListener("change", updateSchedule);
   weeks.addEventListener("input", updateSchedule);
+  half.addEventListener("change", syncRentalFields);
   daily.addEventListener("change", syncRentalFields);
   weekly.addEventListener("change", syncRentalFields);
 

@@ -428,7 +428,7 @@ p {
 
 .rates {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 0.6rem;
   margin: 1.1rem 0 0;
   padding: 0.9rem 0;
@@ -450,6 +450,13 @@ p {
   font-family: var(--serif);
   font-size: 1.45rem;
   font-weight: 560;
+}
+
+.rates .rate-note {
+  margin: 0.1rem 0 0;
+  font-weight: 500;
+  font-size: 0.8rem;
+  color: var(--muted);
 }
 
 .chips {
@@ -932,7 +939,7 @@ textarea:focus-visible,
 
 .choices {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 1fr;
   gap: 0.6rem;
 }
 
@@ -1093,6 +1100,18 @@ textarea:focus-visible,
 @media (max-width: 639px) {
   .topbar {
     display: none;
+  }
+}
+
+@media (min-width: 720px) {
+  .rates {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 800px) {
+  .choices {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
 
