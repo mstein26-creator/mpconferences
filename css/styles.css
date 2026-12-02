@@ -799,9 +799,18 @@ address {
 }
 
 .site-footer a:hover,
-.site-footer a[href="https://micropieces.com"] {
+.site-footer a[href="https://micropieces.com"],
+.site-footer a[href^="tel:"],
+.site-footer a[href^="sms:"],
+.site-footer a[href^="mailto:"] {
   text-decoration: underline;
   text-underline-offset: 0.18em;
+}
+
+.footer-note + .footer-note {
+  margin-top: 0.7rem;
+  padding-top: 0;
+  border-top: 0;
 }
 
 .footer-label {
